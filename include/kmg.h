@@ -10,32 +10,23 @@
 #ifdef _arch_dreamcast
 #	include <sys/cdefs.h>
 	__BEGIN_DECLS
-
-#	include <arch/types.h>
-#else
-
-#ifdef NEED_KOS_TYPES
-typedef unsigned char uint8;
-typedef unsigned short uint16;
-typedef unsigned long uint32;
 #endif
 
-#endif
-
+#include <stdint.h>
 
 /* Header for KMG files. This isn't particularly meant to be future-proof
    since generally you'll build your textures into this format and then
    pair that data with an executable build. For safety though, we go ahead
    and put a version number anyway. All fields are _little endian_. */
 typedef struct kmg_header {
-	uint32		magic;		/* Magic code */
-	uint32		version;	/* Version code */
-	uint32		platform;	/* Platform specifier (major format) */
-	uint32		format;		/* Image (minor) format spec */
-	uint32		width;		/* Image width */
-	uint32		height;		/* Image height */
-	uint32		byte_count;	/* Image's data size in bytes */
-	uint8		padding[36];	/* Pad to a 64-byte header (all zeros) */
+	uint32_t		magic;		/* Magic code */
+	uint32_t		version;	/* Version code */
+	uint32_t		platform;	/* Platform specifier (major format) */
+	uint32_t		format;		/* Image (minor) format spec */
+	uint32_t		width;		/* Image width */
+	uint32_t		height;		/* Image height */
+	uint32_t		byte_count;	/* Image's data size in bytes */
+	uint8_t		padding[36];	/* Pad to a 64-byte header (all zeros) */
 } kmg_header_t;
 
 /* Magic code -- every KMG will start with one of these. */

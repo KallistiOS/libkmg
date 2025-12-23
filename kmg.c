@@ -58,7 +58,7 @@ int kmg_to_img(const char * fn, kos_img_t * rv) {
 	   a non-owned buffer that way and save some transfers. */
 	map = fs_mmap(f);
 	if (map) {
-		rv->data = ((uint8 *)map) + sizeof(hdr);
+		rv->data = ((uint8_t *)map) + sizeof(hdr);
 	}
 
 	/* Setup the kimg struct */
