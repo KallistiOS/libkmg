@@ -3,7 +3,7 @@
    KOS image format loader library
 
    kmg.c
-   Copyright (C)2003 Dan Potter
+   Copyright (C)2003 Megan Potter
 
 */
 

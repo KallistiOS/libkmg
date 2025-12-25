@@ -1,7 +1,7 @@
 # KallistiOS ##version##
 #
 # libkmg Makefile
-# Copyright (c)2003 Dan Potter
+# Copyright (c)2003 Megan Potter
 
 TARGET = libkmg.a
 OBJS = kmg.o
